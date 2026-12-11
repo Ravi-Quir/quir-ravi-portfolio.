@@ -1,0 +1,220 @@
+{
+  "personalInfo": {
+    "name": "Ravi Kyle M. Quir",
+    "section": "IT 110 - CSFV1",
+    "role": "3rd Year BSIT Student, Caraga State University",
+    "tagline": "Building toward a career in information technology.",
+    "intro": "I’m Ravi Kyle M. Quir, a third-year BSIT student at Caraga State University with a growing passion for cybersecurity. I’m studying how systems and data can be kept safe, while sharpening my skills through coursework and hands-on projects.",
+    "photo": "images/profile.jpg",
+    "photoAlt": "Portrait of Ravi Kyle M. Quir wearing glasses and a dark suit",
+    "email": "ravikyle1234@gmail.com",
+    "background": "Beyond the screen, I find joy in leading people and lending a hand to my community. In my quieter hours, I lose myself in books and novels, and I put words to work as a ghostwriter.",
+    "interests": [
+      "Cybersecurity",
+      "Web development",
+      "Leadership",
+      "Community service"
+    ],
+    "goals": [
+      "Strengthen my IT foundation",
+      "Build experience through class projects",
+      "Work toward a career in information technology"
+    ],
+    "facts": [
+      {
+        "label": "Program",
+        "value": "BSIT"
+      },
+      {
+        "label": "Year",
+        "value": "3rd Year"
+      },
+      {
+        "label": "University",
+        "value": "Caraga State University"
+      },
+      {
+        "label": "Section",
+        "value": "IT 110 - CSFV1"
+      }
+    ],
+    "hobbies": [
+      "Gym: building strength and discipline, one rep at a time",
+      "Running: clearing my mind and pushing my pace",
+      "Hill climbing: chasing the view that makes every step worth it",
+      "Reading books and novels: exploring new worlds page by page",
+      "Ghostwriting: helping ideas find their voice"
+    ]
+  },
+  "siteContent": {
+    "title": "Ravi Kyle M. Quir | Portfolio",
+    "description": "Portfolio of Ravi Kyle M. Quir, a third-year BSIT student at Caraga State University.",
+    "logoPath": "images/logo.svg",
+    "logoAlt": "RQ monogram, Ravi Kyle M. Quir’s portfolio",
+    "brandName": "Ravi Kyle M. Quir",
+    "heroMark": "RQ",
+    "navigationLabel": "Main navigation",
+    "skipLinkLabel": "Skip to main content",
+    "menuOpenLabel": "Open navigation menu",
+    "menuCloseLabel": "Close navigation menu",
+    "themeDarkLabel": "Switch to dark mode",
+    "themeLightLabel": "Switch to light mode",
+    "backToTopLabel": "Back to top",
+    "navigation": [
+      {
+        "label": "Home",
+        "target": "home"
+      },
+      {
+        "label": "About",
+        "target": "about"
+      },
+      {
+        "label": "Skills",
+        "target": "skills"
+      },
+      {
+        "label": "Projects",
+        "target": "projects"
+      },
+      {
+        "label": "Education",
+        "target": "education"
+      },
+      {
+        "label": "Contact",
+        "target": "contact"
+      }
+    ],
+    "sections": {
+      "home": {
+        "label": "Home",
+        "eyebrow": "Hello, I’m",
+        "cta": "Explore my projects"
+      },
+      "about": {
+        "label": "About Me",
+        "description": "A little about my studies, interests, and direction.",
+        "introLabel": "A little about me",
+        "interestsLabel": "Interests",
+        "goalsLabel": "Goals",
+        "hobbiesLabel": "Hobbies and free time"
+      },
+      "skills": {
+        "label": "Skills",
+        "description": "People skills, practical technical work, and web development."
+      },
+      "projects": {
+        "label": "Projects",
+        "description": "Class exercises and prototypes, with the tools and purpose behind each one."
+      },
+      "education": {
+        "label": "Education",
+        "description": "The schools that have shaped my journey so far."
+      },
+      "contact": {
+        "label": "Contact",
+        "description": "Send me an email or copy my address."
+      }
+    },
+    "emptyStates": {
+      "skills": "Skill details will be added here.",
+      "projects": "Project entries will appear here once they’re added.",
+      "education": "Education details will be added here.",
+      "interests": "Not added yet.",
+      "goals": "Not added yet.",
+      "socialLinks": "Not added yet.",
+      "email": "Not added yet."
+    },
+    "labels": {
+      "technologies": "Technologies",
+      "projectLink": "View project",
+      "githubLink": "GitHub repository",
+      "linkUnavailable": "Project link not provided",
+      "expectedGraduation": "Expected graduation",
+      "filterAll": "All projects",
+      "filterLabel": "Filter projects by technology",
+      "email": "Email",
+      "socialProfiles": "Social profiles",
+      "mobileMenu": "Menu",
+      "profileImageFallback": "Profile illustration",
+      "copyEmail": "Copy email",
+      "copied": "Email copied"
+    },
+    "footer": {
+      "identity": "Ravi Kyle M. Quir | IT 110 Final Project",
+      "copyright": "© 2026 Ravi Kyle M. Quir. All rights reserved."
+    },
+    "assetFallback": "images/project-placeholder.svg"
+  },
+  "socialLinks": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/ravi.quir.31/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Leadership",
+      "description": "Clear communication, teamwork, and steady time management.",
+      "items": [
+        "Communication",
+        "Teamwork",
+        "Time Management"
+      ]
+    },
+    {
+      "category": "Technical Proficiency",
+      "description": "Everyday computer skills and introductory programming fundamentals.",
+      "items": [
+        "Computer Literacy",
+        "Troubleshooting",
+        "Basic Programming"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "description": "Core web technologies for building responsive pages.",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "years": "2022 – Present",
+      "expectedGraduation": "2028",
+      "description": "Currently pursuing the program as a third-year student."
+    },
+    {
+      "institution": "Saint Joseph Institute of Technology (SJIT)",
+      "program": "Senior High School",
+      "years": "2019 – 2021",
+      "description": "A stepping stone that carried me from high school toward college."
+    },
+    {
+      "institution": "Butuan City School of Arts and Trades (BCSAT)",
+      "program": "Junior High School",
+      "years": "2015 – 2019",
+      "description": "Where my secondary school journey began."
+    }
+  ],
+  "projects": [
+    {
+      "title": "JSON-Driven Portfolio Website",
+      "description": "My IT 110 final project: a responsive portfolio that loads its content from a JSON file, with dark mode and project filtering.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": ""
+    }
+  ]
+}

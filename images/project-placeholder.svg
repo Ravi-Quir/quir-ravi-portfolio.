@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">Project image placeholder</title>
+  <desc id="description">An abstract blue illustration to replace with a project screenshot.</desc>
+  <rect width="960" height="600" fill="#e8e8e8"/>
+  <rect x="88" y="82" width="784" height="436" rx="18" fill="#fff"/>
+  <rect x="128" y="124" width="704" height="42" rx="8" fill="#111"/>
+  <circle cx="158" cy="145" r="8" fill="#fff"/>
+  <circle cx="186" cy="145" r="8" fill="#bbb"/>
+  <rect x="128" y="204" width="300" height="266" rx="12" fill="#ddd"/>
+  <rect x="460" y="204" width="372" height="38" rx="8" fill="#888"/>
+  <rect x="460" y="270" width="322" height="24" rx="6" fill="#ccc"/>
+  <rect x="460" y="314" width="350" height="24" rx="6" fill="#ccc"/>
+  <rect x="460" y="378" width="158" height="56" rx="8" fill="#111"/>
+</svg>
